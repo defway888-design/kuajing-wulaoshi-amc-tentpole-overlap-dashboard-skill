@@ -14,20 +14,22 @@
 
 ## 首次安装
 
-这是公开仓库。无需向跨境吴老师提交 GitHub 用户名、接受私有仓库邀请或提供密码与令牌。将下面整段指令发送给 Codex：
+这是公开仓库。无需向跨境吴老师提交 GitHub 用户名、接受私有仓库邀请或提供密码与令牌。将下面整段指令发送给你使用的 AI Agent：
 
 ```text
 请从 https://github.com/defway888-design/kuajing-wulaoshi-amc-tentpole-overlap-dashboard-skill 安装跨境吴老师 AMC Tentpole 阶段重叠看板 Skill，并在安装后告诉我如何启动。
 ```
 
-如果当前 Codex 会话尚未识别新安装的 Skill，请按客户端提示刷新或重新打开会话。
+若当前平台不支持原生 Skill 安装，可将仓库完整文件载入该平台的项目规则、知识库或文件上下文；执行时须能读取 `SKILL.md` 及其引用资源，并具备本 Skill 要求的数据接口或工具。
+
+如果当前 AI Agent 会话尚未识别新安装的 Skill，请按客户端提示刷新或重新打开会话。
 
 ## 启动方式
 
 发送以下指令启动 Skill；如果尚未上传报表，Skill 会提示你上传亚马逊营销云 AMC 中 Tentpole phase overlap Case 运行后导出的 CSV：
 
 ```text
-使用 $kuajing-wulaoshi-amc-tentpole-overlap-dashboard 生成 Tentpole Phase Overlap 数据看板；若我尚未上传 AMC 报表，请先提示我上传。
+使用跨境吴老师 AMC Tentpole 阶段重叠看板 Skill 生成数据看板；若我尚未上传 AMC 报表，请先提示我上传。
 ```
 
 ## 执行结果与失败边界
@@ -41,7 +43,7 @@ Skill 先检查 CSV 的字段、七种组合和数值格式，再依次请你选
 ## 仓库文件
 
 - [`SKILL.md`](SKILL.md)：执行入口与固定工作流程。
-- [`agents/openai.yaml`](agents/openai.yaml)：Codex 支持时使用的显示名称与默认启动语。
+- [`agents/openai.yaml`](agents/openai.yaml)：支持 `agents/openai.yaml` 的平台使用的可选名称与默认启动语。
 - [`references/data-contract.md`](references/data-contract.md)：字段、阶段映射和计算口径。
 - [`assets/dashboard_template.html`](assets/dashboard_template.html)：带吴老师品牌标识的固定离线模板。
 - [`scripts/tentpole_dashboard.cjs`](scripts/tentpole_dashboard.cjs)：CSV 核验和看板生成程序。
